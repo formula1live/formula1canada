@@ -10,7 +10,7 @@ A professional, SEO-optimized blog for the Formula 1 Lenovo Grand Prix du Canada
 - **Live Streaming Integration**: Dedicated streaming screen with a "Watch Live" call-to-action.
 
 ## Live URL
-[https://formula1live.github.io/Formula-1-Canada](https://formula1live.github.io/Formula-1-Canada)
+[https://formula1live.github.io/Formula1Canada/](https://formula1live.github.io/Formula1Canada/)
 
 ## SEO Elements Included
 - Canonical URL
