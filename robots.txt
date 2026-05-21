@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://formula1live.github.io/formula1canada/sitemap.xml
